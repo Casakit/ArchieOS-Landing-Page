@@ -1,5 +1,5 @@
 import React from 'react';
-import iphoneScreen from '@/assets/iphone-screen.jpg';
+import iphoneScreen from '@/assets/iphone-hero-screen.png';
 
 const IPhoneMockup: React.FC = () => {
   return (
