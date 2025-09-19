@@ -1,10 +1,7 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Plus } from 'lucide-react';
 
-const products = ['iPhone', 'Watch', 'Mac'];
-
 const ProductShowcase: React.FC = () => {
-  const [activeProduct, setActiveProduct] = useState('iPhone');
 
   return (
     <section id="product-showcase" className="bg-background px-6 py-24">
@@ -18,34 +15,6 @@ const ProductShowcase: React.FC = () => {
             It's not one big problem—it's the death by a thousand cuts. Every missed lead, every scattered system, 
             every hour spent on admin instead of selling. The chaos compounds until you're drowning in your own success.
           </p>
-        </div>
-
-        {/* Product Tabs */}
-        <div className="flex items-center justify-between mb-12">
-          <div className="flex gap-2">
-            {products.map((product) => (
-              <button
-                key={product}
-                onClick={() => setActiveProduct(product)}
-                className={`px-6 py-2 rounded-full text-sm font-medium transition-all ${
-                  activeProduct === product
-                    ? 'bg-foreground text-background'
-                    : 'bg-secondary text-foreground hover:bg-muted'
-                }`}
-              >
-                {product}
-              </button>
-            ))}
-          </div>
-          <a 
-            href="#" 
-            className="text-accent hover:underline text-sm font-medium flex items-center gap-1"
-          >
-            View all product innovations
-            <span className="inline-block w-5 h-5 rounded-full border-2 border-accent flex items-center justify-center">
-              <Plus className="w-3 h-3" />
-            </span>
-          </a>
         </div>
 
         {/* Product Cards - Horizontal Scroll */}
