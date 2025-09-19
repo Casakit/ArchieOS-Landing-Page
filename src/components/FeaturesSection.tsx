@@ -1,5 +1,5 @@
 import React from 'react';
-import { Music, Users, Headphones } from 'lucide-react';
+import { Music, Users, Headphones, BarChart3, Clock, MapPin, Zap, Globe, Calendar } from 'lucide-react';
 
 const FeaturesSection: React.FC = () => {
   return (
@@ -17,65 +17,133 @@ const FeaturesSection: React.FC = () => {
         </div>
 
         {/* Feature Cards */}
-        <div className="flex flex-col gap-6 max-w-4xl mx-auto">
-          {/* Control Feature */}
-          <div className="bg-gradient-to-br from-blue-500 to-indigo-600 rounded-3xl p-8 text-white relative overflow-hidden">
-            <div className="relative z-10">
-              <p className="text-white/80 text-sm mb-4">Outcome #1</p>
-              <h3 className="text-3xl font-bold mb-4 leading-tight">
-                Control
-              </h3>
-              <p className="text-white/90 text-lg leading-relaxed">
-                Everything in one place, nothing falls through. Your entire business 
-                orchestrated from a single conversation thread.
-              </p>
-              <div className="mt-8">
-                <div className="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center">
-                  <Music className="w-6 h-6 text-white" />
+        <div className="flex flex-col gap-8">
+          {/* Control Feature - Visual on Right */}
+          <div className="bg-gradient-to-br from-blue-500 to-indigo-600 rounded-3xl overflow-hidden">
+            <div className="flex flex-col lg:flex-row min-h-[400px]">
+              {/* Text Content */}
+              <div className="flex-1 p-12 flex flex-col justify-center text-white">
+                <h3 className="text-5xl font-bold mb-6 leading-tight">
+                  Control
+                </h3>
+                <p className="text-white/90 text-xl leading-relaxed">
+                  Everything in one place, nothing falls through. Your entire business 
+                  orchestrated from a single conversation thread.
+                </p>
+              </div>
+              
+              {/* Visual Content */}
+              <div className="flex-1 relative bg-gradient-to-br from-white/10 to-transparent p-12 flex items-center justify-center">
+                <div className="relative w-full h-full flex items-center justify-center">
+                  {/* Dashboard Visualization */}
+                  <div className="absolute inset-0 flex items-center justify-center">
+                    <div className="grid grid-cols-2 gap-4 w-full max-w-sm">
+                      <div className="bg-white/20 backdrop-blur rounded-2xl p-6 transform -rotate-3">
+                        <BarChart3 className="w-8 h-8 text-white mb-3" />
+                        <div className="h-2 bg-white/40 rounded mb-2"></div>
+                        <div className="h-2 bg-white/30 rounded w-3/4"></div>
+                      </div>
+                      <div className="bg-white/20 backdrop-blur rounded-2xl p-6 transform rotate-3">
+                        <Zap className="w-8 h-8 text-white mb-3" />
+                        <div className="h-2 bg-white/40 rounded mb-2"></div>
+                        <div className="h-2 bg-white/30 rounded w-2/3"></div>
+                      </div>
+                      <div className="bg-white/20 backdrop-blur rounded-2xl p-6 transform rotate-2">
+                        <Music className="w-8 h-8 text-white mb-3" />
+                        <div className="h-2 bg-white/40 rounded mb-2"></div>
+                        <div className="h-2 bg-white/30 rounded w-5/6"></div>
+                      </div>
+                      <div className="bg-white/20 backdrop-blur rounded-2xl p-6 transform -rotate-2">
+                        <Calendar className="w-8 h-8 text-white mb-3" />
+                        <div className="h-2 bg-white/40 rounded mb-2"></div>
+                        <div className="h-2 bg-white/30 rounded w-3/4"></div>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
-            <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
           </div>
 
-          {/* Time Feature */}
-          <div className="bg-gradient-to-br from-green-500 to-emerald-600 rounded-3xl p-8 text-white relative overflow-hidden">
-            <div className="relative z-10">
-              <p className="text-white/80 text-sm mb-4">Outcome #2</p>
-              <h3 className="text-3xl font-bold mb-4 leading-tight">
-                Time
-              </h3>
-              <p className="text-white/90 text-lg leading-relaxed">
-                Get hours back every day for what matters. Focus on relationships, 
-                not repetitive tasks.
-              </p>
-              <div className="mt-8">
-                <div className="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center">
-                  <Users className="w-6 h-6 text-white" />
+          {/* Time Feature - Visual on Left */}
+          <div className="bg-gradient-to-br from-green-500 to-emerald-600 rounded-3xl overflow-hidden">
+            <div className="flex flex-col lg:flex-row-reverse min-h-[400px]">
+              {/* Text Content */}
+              <div className="flex-1 p-12 flex flex-col justify-center text-white">
+                <h3 className="text-5xl font-bold mb-6 leading-tight">
+                  Time
+                </h3>
+                <p className="text-white/90 text-xl leading-relaxed">
+                  Get hours back every day for what matters. Focus on relationships, 
+                  not repetitive tasks.
+                </p>
+              </div>
+              
+              {/* Visual Content */}
+              <div className="flex-1 relative bg-gradient-to-bl from-white/10 to-transparent p-12 flex items-center justify-center">
+                <div className="relative w-full h-full flex items-center justify-center">
+                  {/* Clock Visualization */}
+                  <div className="relative">
+                    <div className="w-48 h-48 rounded-full border-4 border-white/30 flex items-center justify-center">
+                      <Clock className="w-24 h-24 text-white" />
+                    </div>
+                    {/* Floating time saved indicators */}
+                    <div className="absolute -top-4 -right-4 bg-white/20 backdrop-blur rounded-full px-4 py-2 text-white font-semibold">
+                      +3h saved
+                    </div>
+                    <div className="absolute -bottom-4 -left-4 bg-white/20 backdrop-blur rounded-full px-4 py-2 text-white font-semibold">
+                      +5h freed
+                    </div>
+                    <div className="absolute top-1/2 -right-8 bg-white/20 backdrop-blur rounded-full px-4 py-2 text-white font-semibold">
+                      +2h gained
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
-            <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
           </div>
 
-          {/* Freedom Feature */}
-          <div className="bg-gradient-to-br from-purple-500 to-pink-600 rounded-3xl p-8 text-white relative overflow-hidden">
-            <div className="relative z-10">
-              <p className="text-white/80 text-sm mb-4">Outcome #3</p>
-              <h3 className="text-3xl font-bold mb-4 leading-tight">
-                Freedom
-              </h3>
-              <p className="text-white/90 text-lg leading-relaxed">
-                Work from anywhere, anytime, on your terms. Your business follows you, 
-                not the other way around.
-              </p>
-              <div className="mt-8">
-                <div className="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center">
-                  <Headphones className="w-6 h-6 text-white" />
+          {/* Freedom Feature - Visual on Right */}
+          <div className="bg-gradient-to-br from-purple-500 to-pink-600 rounded-3xl overflow-hidden">
+            <div className="flex flex-col lg:flex-row min-h-[400px]">
+              {/* Text Content */}
+              <div className="flex-1 p-12 flex flex-col justify-center text-white">
+                <h3 className="text-5xl font-bold mb-6 leading-tight">
+                  Freedom
+                </h3>
+                <p className="text-white/90 text-xl leading-relaxed">
+                  Work from anywhere, anytime, on your terms. Your business follows you, 
+                  not the other way around.
+                </p>
+              </div>
+              
+              {/* Visual Content */}
+              <div className="flex-1 relative bg-gradient-to-br from-white/10 to-transparent p-12 flex items-center justify-center">
+                <div className="relative w-full h-full flex items-center justify-center">
+                  {/* World Map Visualization */}
+                  <div className="relative">
+                    <Globe className="w-32 h-32 text-white/40" />
+                    {/* Location pins */}
+                    <div className="absolute top-0 left-1/4 animate-pulse">
+                      <MapPin className="w-6 h-6 text-white" />
+                    </div>
+                    <div className="absolute bottom-1/4 right-0 animate-pulse" style={{ animationDelay: '0.5s' }}>
+                      <MapPin className="w-6 h-6 text-white" />
+                    </div>
+                    <div className="absolute top-1/3 right-1/4 animate-pulse" style={{ animationDelay: '1s' }}>
+                      <MapPin className="w-6 h-6 text-white" />
+                    </div>
+                    {/* Device mockups */}
+                    <div className="absolute -bottom-8 -right-8 bg-white/20 backdrop-blur rounded-2xl p-4 transform rotate-6">
+                      <Headphones className="w-8 h-8 text-white" />
+                    </div>
+                    <div className="absolute -top-8 -left-8 bg-white/20 backdrop-blur rounded-2xl p-4 transform -rotate-6">
+                      <Users className="w-8 h-8 text-white" />
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
-            <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
           </div>
         </div>
       </div>
