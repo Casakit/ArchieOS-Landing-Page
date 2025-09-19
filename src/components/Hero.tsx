@@ -17,14 +17,18 @@ const Hero: React.FC = () => {
               <span className="absolute inset-0 bg-highlight rounded-full scale-110 -rotate-1" />
             </span>
           </h1>
-          <p className="text-xl md:text-2xl text-muted-foreground mt-8 max-w-2xl mx-auto">
-            Run your business from your text messages.
-          </p>
         </div>
 
         {/* iPhone Mockup */}
         <div className="flex justify-center animate-fade-in animation-delay-300">
           <IPhoneMockup />
+        </div>
+
+        {/* Subheadline - moved below iPhone */}
+        <div className="text-center mt-16 animate-fade-in animation-delay-300">
+          <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto">
+            Run your business from your text messages.
+          </p>
         </div>
       </div>
     </section>
