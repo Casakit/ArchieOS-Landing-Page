@@ -128,4 +128,13 @@ All colors MUST be HSL.
   .animation-delay-600 {
     animation-delay: 600ms;
   }
+  
+  /* Hide scrollbar for horizontal scroll */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
 }

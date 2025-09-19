@@ -47,10 +47,10 @@ const ProductShowcase: React.FC = () => {
           </a>
         </div>
 
-        {/* Product Cards */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {/* Product Cards - Horizontal Scroll */}
+        <div className="flex gap-6 overflow-x-auto pb-4 -mx-6 px-6 scrollbar-hide">
           {/* Recycled Content Card */}
-          <div className="bg-black text-white rounded-3xl p-8 relative overflow-hidden group">
+          <div className="bg-black text-white rounded-3xl p-8 relative overflow-hidden group min-w-[400px] flex-shrink-0">
             <div className="relative z-10">
               <p className="text-gray-400 text-sm mb-4">iPhone Air</p>
               <h3 className="text-3xl font-bold mb-8 leading-tight">
@@ -84,7 +84,7 @@ const ProductShowcase: React.FC = () => {
           </div>
 
           {/* Packaging Card */}
-          <div className="bg-highlight text-black rounded-3xl p-8 relative overflow-hidden">
+          <div className="bg-highlight text-black rounded-3xl p-8 relative overflow-hidden min-w-[400px] flex-shrink-0">
             <div className="relative z-10">
               <p className="text-black/60 text-sm mb-4">Package and Ship</p>
               <h3 className="text-3xl font-bold mb-8 leading-tight">
@@ -123,8 +123,8 @@ const ProductShowcase: React.FC = () => {
             </div>
           </div>
 
-          {/* Recovery Card (Partial View) */}
-          <div className="bg-white rounded-3xl p-8 border border-border relative overflow-hidden hidden lg:block">
+          {/* Recovery Card */}
+          <div className="bg-white rounded-3xl p-8 border border-border relative overflow-hidden min-w-[400px] flex-shrink-0">
             <div className="relative z-10">
               <p className="text-muted-foreground text-sm mb-4">Recovery</p>
               <h3 className="text-3xl font-bold mb-4 leading-tight">
