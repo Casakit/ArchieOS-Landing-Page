@@ -18,7 +18,7 @@ const FeaturesSection: React.FC = () => {
         </div>
 
         {/* Feature Cards */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="flex flex-col gap-8 max-w-4xl mx-auto">
           {/* Music Feature */}
           <div className="bg-gradient-to-br from-red-500 to-pink-600 rounded-3xl p-8 text-white relative overflow-hidden">
             <div className="relative z-10">
