@@ -7,7 +7,7 @@ const ProductShowcase: React.FC = () => {
   const [activeProduct, setActiveProduct] = useState('iPhone');
 
   return (
-    <section className="bg-background px-6 py-24">
+    <section id="product-showcase" className="bg-background px-6 py-24">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="mb-12">
