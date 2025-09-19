@@ -1,5 +1,5 @@
 import React from 'react';
-import IPadMockup from './IPadMockup';
+import IPhoneMockup from './IPhoneMockup';
 
 const Hero: React.FC = () => {
   return (
@@ -19,9 +19,9 @@ const Hero: React.FC = () => {
           </h1>
         </div>
 
-        {/* iPad Mockup */}
+        {/* iPhone Mockup */}
         <div className="flex justify-center animate-fade-in animation-delay-300">
-          <IPadMockup />
+          <IPhoneMockup />
         </div>
       </div>
     </section>
