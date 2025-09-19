@@ -10,14 +10,15 @@ const ExploreSection: React.FC = () => {
           {/* Text Content */}
           <div className="flex-1 max-w-xl">
             <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-6 leading-tight">
-              Explore
+              Ready to end
               <br />
-              iPhone 15 Pro
-              <br />
-              accessories.
+              the chaos?
             </h2>
+            <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
+              Join the Founders' Circle of 100 top agents who are taking control of their business.
+            </p>
             <button className="flex items-center gap-2 text-primary hover:underline transition-all text-lg font-medium group">
-              <span>Shop</span>
+              <span>Start the Conversation</span>
               <ChevronRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </button>
           </div>
