@@ -4,7 +4,7 @@ import IPhoneMockup from './IPhoneMockup';
 
 const ExploreSection: React.FC = () => {
   return (
-    <section className="bg-card px-6 py-24">
+    <section className="bg-card px-6 py-20">
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col lg:flex-row items-center justify-between gap-12">
           {/* Text Content */}
@@ -25,7 +25,7 @@ const ExploreSection: React.FC = () => {
 
           {/* iPhone Mockup */}
           <div className="flex-1 flex justify-center lg:justify-end">
-            <div className="scale-110 lg:scale-125">
+            <div className="scale-90 lg:scale-100">
               <IPhoneMockup />
             </div>
           </div>

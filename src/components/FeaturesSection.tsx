@@ -3,7 +3,7 @@ import { Music, Users, Headphones } from 'lucide-react';
 
 const FeaturesSection: React.FC = () => {
   return (
-    <section className="bg-background px-6 py-24">
+    <section className="bg-background px-6 py-20">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="text-center mb-16">
@@ -17,7 +17,7 @@ const FeaturesSection: React.FC = () => {
         </div>
 
         {/* Feature Cards */}
-        <div className="flex flex-col gap-8 max-w-4xl mx-auto">
+        <div className="flex flex-col gap-6 max-w-4xl mx-auto">
           {/* Control Feature */}
           <div className="bg-gradient-to-br from-blue-500 to-indigo-600 rounded-3xl p-8 text-white relative overflow-hidden">
             <div className="relative z-10">

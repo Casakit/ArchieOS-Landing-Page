@@ -4,10 +4,10 @@ import { Bell, Link2, Clock, MessageSquare, Mail, Calendar } from 'lucide-react'
 const ProductShowcase: React.FC = () => {
 
   return (
-    <section id="product-showcase" className="bg-background px-6 py-24">
+    <section id="product-showcase" className="bg-background px-6 py-20">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
-        <div className="mb-12">
+        <div className="mb-16">
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-6 max-w-4xl">
             The thousand cuts that are killing your business.
           </h2>
