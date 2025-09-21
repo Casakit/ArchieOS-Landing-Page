@@ -1,5 +1,4 @@
 import React from 'react';
-import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
 import { MessageSquare, CheckCircle, Timer, Mail, Users, Calendar, UserPlus, AlertCircle, MessageCircle, Sparkles, FileText, Activity, ClipboardCheck } from 'lucide-react';
 
 const FeatureCarousel: React.FC = () => {
@@ -254,47 +253,30 @@ const FeatureCarousel: React.FC = () => {
   ];
 
   return (
-    <div className="relative">
-      <Carousel
-        opts={{
-          align: "start",
-          loop: true,
-          slidesToScroll: 1,
-        }}
-        className="w-full"
-      >
-        <CarouselContent className="-ml-6">
+    <div className="relative w-full">
+      {/* Horizontal scroll container */}
+      <div className="feature-carousel-scroll overflow-x-auto overflow-y-hidden scroll-smooth">
+        <div className="flex gap-6 pb-4">
           {features.map((feature) => (
-            <CarouselItem key={feature.id} className="pl-6 md:basis-1/2 lg:basis-1/3">
-              <div className={`relative w-full h-[750px] bg-gradient-to-br ${feature.gradient} rounded-3xl overflow-hidden p-6 flex flex-col shadow-2xl`}>
-                {/* Visual section - 70% */}
-                <div className="flex-1 relative">
-                  {feature.demo}
-                </div>
+            <div 
+              key={feature.id} 
+              className={`flex-none w-[90vw] sm:w-[400px] md:w-[450px] h-[750px] bg-gradient-to-br ${feature.gradient} rounded-3xl overflow-hidden p-6 flex flex-col shadow-2xl snap-start`}
+            >
+              {/* Visual section - 70% */}
+              <div className="flex-1 relative">
+                {feature.demo}
+              </div>
 
-                {/* Text section - 30% */}
-                <div className="h-[225px] flex flex-col justify-end">
-                  <h3 className="text-white text-3xl font-bold mb-3">{feature.title}</h3>
+              {/* Text section - 30% */}
+              <div className="h-[225px] flex flex-col justify-end">
+                <h3 className="text-white text-3xl font-bold mb-3">{feature.title}</h3>
                 <p className="text-white/90 text-base leading-relaxed">
                   {feature.description}
                 </p>
               </div>
             </div>
-          </CarouselItem>
-        ))}
-        </CarouselContent>
-        <CarouselPrevious className="hidden md:flex -left-12 bg-white/10 border-white/20 text-white hover:bg-white/20 hover:text-white" />
-        <CarouselNext className="hidden md:flex -right-12 bg-white/10 border-white/20 text-white hover:bg-white/20 hover:text-white" />
-      </Carousel>
-      
-      {/* Carousel indicators */}
-      <div className="flex justify-center gap-1.5 mt-6">
-        {features.map((_, idx) => (
-          <div
-            key={idx}
-            className="w-2 h-2 rounded-full bg-foreground/20"
-          />
-        ))}
+          ))}
+        </div>
       </div>
     </div>
   );
