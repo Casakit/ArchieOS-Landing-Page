@@ -8,11 +8,13 @@ const FeaturesSection: React.FC = () => {
         {/* Header */}
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-6">
-            What if everything just worked?
+            The job changed. The tools didn’t.
           </h2>
           <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Imagine a world where your business runs itself. Where every lead is captured, 
-            every follow-up happens, and you have time for what matters.
+            The local expert is gone. Your territory is bigger than ever, so you live in your car. You can’t log into
+            portals or fill PDFs at 60 km/h. You can talk, you can text, you can leave a voice memo—then everything else
+            waits until 2 a.m. The job should be prospecting and doing deals, but the industry turned you into a
+            marketer, designer, and compliance officer. It’s death by a thousand small requests, all day.
           </p>
         </div>
 
@@ -23,13 +25,8 @@ const FeaturesSection: React.FC = () => {
             <div className="flex flex-col lg:flex-row min-h-[400px]">
               {/* Text Content */}
               <div className="flex-1 p-12 flex flex-col justify-center text-white">
-                <h3 className="text-5xl font-bold mb-6 leading-tight">
-                  Control
-                </h3>
-                <p className="text-white/90 text-xl leading-relaxed">
-                  Everything in one place, nothing falls through. Your entire business 
-                  orchestrated from a single conversation thread.
-                </p>
+                <h3 className="text-5xl font-bold mb-6 leading-tight">Always in the car</h3>
+                <p className="text-white/90 text-xl leading-relaxed">Bigger territory than ever. You can talk, text, and leave voice memos—not log into portals or fill PDFs on the road.</p>
               </div>
               
               {/* Visual Content */}
@@ -70,13 +67,8 @@ const FeaturesSection: React.FC = () => {
             <div className="flex flex-col lg:flex-row-reverse min-h-[400px]">
               {/* Text Content */}
               <div className="flex-1 p-12 flex flex-col justify-center text-white">
-                <h3 className="text-5xl font-bold mb-6 leading-tight">
-                  Time
-                </h3>
-                <p className="text-white/90 text-xl leading-relaxed">
-                  Get hours back every day for what matters. Focus on relationships, 
-                  not repetitive tasks.
-                </p>
+                <h3 className="text-5xl font-bold mb-6 leading-tight">Desktop tools in a mobile job</h3>
+                <p className="text-white/90 text-xl leading-relaxed">Portals, PDFs, and spreadsheets were built for desks. Every “one more tool” slows you down when you’re not at one.</p>
               </div>
               
               {/* Visual Content */}
@@ -108,13 +100,8 @@ const FeaturesSection: React.FC = () => {
             <div className="flex flex-col lg:flex-row min-h-[400px]">
               {/* Text Content */}
               <div className="flex-1 p-12 flex flex-col justify-center text-white">
-                <h3 className="text-5xl font-bold mb-6 leading-tight">
-                  Freedom
-                </h3>
-                <p className="text-white/90 text-xl leading-relaxed">
-                  Work from anywhere, anytime, on your terms. Your business follows you, 
-                  not the other way around.
-                </p>
+                <h3 className="text-5xl font-bold mb-6 leading-tight">A thousand little tasks</h3>
+                <p className="text-white/90 text-xl leading-relaxed">Reschedules, vendors, docs, compliance, follow‑ups. None of it makes money; all of it steals time from prospecting and deals.</p>
               </div>
               
               {/* Visual Content */}

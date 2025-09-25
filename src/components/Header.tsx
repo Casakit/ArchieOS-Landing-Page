@@ -14,12 +14,12 @@ const Header: React.FC = () => {
         <div className="text-2xl font-bold text-foreground">
           ArchieOS
         </div>
-        <Button 
+        <Button
           onClick={handleSeeHow}
           variant="outline"
           className="font-medium"
         >
-          See How
+          Request Invite
         </Button>
       </div>
     </header>

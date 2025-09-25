@@ -15,23 +15,23 @@ const FeatureCarousel: React.FC = () => {
   const features = [
     {
       id: 1,
-      title: "Think It. Text It. Done.",
-      description: "A simple iMessage screen. You text: 'Tell Sarah to get the keys for Main St.' A single checkmark appears. Done.",
+      title: "Paperwork, Done.",
+      description: "Listing paperwork (RECO Info Guide, Listing Agreement) prepared and sent for e‑signature. No templates. No portals.",
       gradient: "from-blue-500 to-blue-600",
       expandedContent: {
-        subtitle: "Natural Language Task Management",
-        details: "Transform your thoughts into action instantly. No forms, no clicks, no friction. Just text what you need done, and Archie handles the rest.",
+        subtitle: "Automated document prep & e‑sign",
+        details: "Archie fills required forms, packages them, and manages e‑sign automatically. You just review and approve via text.",
         benefits: [
-          "Instant task creation from any message",
-          "Smart context understanding",
-          "Automatic assignment to team members",
-          "Real-time confirmation"
+          "Pre‑filled compliant templates",
+          "One‑tap approvals over text",
+          "Automatic filing to SkySlope",
+          "Status updates you can trust"
         ],
         useCases: [
-          "Tell John to schedule the inspection for Tuesday",
-          "Remind me to call the Smiths about their offer",
-          "Get the staging company to Main St by Friday",
-          "Send contracts to buyers by 3pm"
+          "Send listing agreement for signature",
+          "Issue buyer rep agreement",
+          "Collect signed waiver / NOF",
+          "Route signed docs to compliance"
         ]
       },
       demo: (
@@ -43,9 +43,9 @@ const FeatureCarousel: React.FC = () => {
                   <MessageSquare className="w-6 h-6 text-white" />
                 </div>
                 <div className="flex-1">
-                  <div className="bg-white/30 backdrop-blur-sm rounded-2xl p-4">
-                    <p className="text-white text-sm">"Tell Sarah to get the keys for Main St."</p>
-                  </div>
+                <div className="bg-white/30 backdrop-blur-sm rounded-2xl p-4">
+                  <p className="text-white text-sm">"Prepare listing agreement and send for signatures."</p>
+                </div>
                 </div>
               </div>
               <div className="flex justify-end">
@@ -60,23 +60,23 @@ const FeatureCarousel: React.FC = () => {
     },
     {
       id: 2,
-      title: "Your Next Listing, On Autopilot.",
-      description: "Archie sends: 'Looks like 123 Main St is ready. Start the listing plan?' A single 'Yes' kicks off everything.",
+      title: "Draft MLS & Cornerstone.",
+      description: "LLM drafts your MLS description and metadata. You get a PDF preview by text. Reply with edits, and it updates.",
       gradient: "from-purple-600 to-pink-600",
       expandedContent: {
-        subtitle: "Automated Listing Workflows",
-        details: "From property prep to going live on MLS, Archie orchestrates your entire listing process. One approval sets multiple tasks in motion.",
+        subtitle: "Listing copy & data, auto‑generated",
+        details: "Once key details and photos are in, Archie drafts the MLS and brokerage listing. You approve; it moves it forward.",
         benefits: [
-          "Complete listing automation",
-          "Parallel task execution",
-          "Vendor coordination",
-          "Timeline optimization"
+          "Fast, on‑brand descriptions",
+          "Metadata auto‑filled",
+          "PDF preview via text",
+          "Iterate by replying"
         ],
         useCases: [
-          "Photography scheduled automatically",
-          "Staging company contacted and booked",
-          "Marketing materials prepared",
-          "MLS listing drafted and ready for review"
+          "Draft MLS from photos + notes",
+          "Update rooms, features, inclusions",
+          "Export for Cornerstone/website",
+          "Send final copy to agent for approval"
         ]
       },
       demo: (
@@ -105,23 +105,23 @@ const FeatureCarousel: React.FC = () => {
     },
     {
       id: 3,
-      title: "Your Private Co-pilot.",
-      description: "When Archie is added to a group chat, a simple 'Listening' indicator glows. Tap it, and it's off. Simple.",
+      title: "Showings, Handled.",
+      description: "Configures BrokerBay showing instructions from your preferences. Shares screenshots for a quick thumbs‑up.",
       gradient: "from-green-500 to-teal-600",
       expandedContent: {
-        subtitle: "Smart Privacy Controls",
-        details: "Archie respects your boundaries. Easily control when and how it listens, ensuring complete privacy and compliance.",
+        subtitle: "BrokerBay setup & coordination",
+        details: "Archie sets instructions, updates availability, and requests a quick visual confirm before going live.",
         benefits: [
-          "One-tap privacy toggle",
-          "Visual listening indicators",
-          "Selective conversation monitoring",
-          "GDPR compliant"
+          "Default templates applied",
+          "Quick visual confirmation",
+          "Auto‑update as status changes",
+          "Less time in portals"
         ],
         useCases: [
-          "Private client discussions",
-          "Team strategy meetings",
-          "Sensitive negotiations",
-          "Personal conversations"
+          "Configure codes and notes",
+          "Pause/resume showings",
+          "Share instructions with co‑op",
+          "Capture feedback automatically"
         ]
       },
       demo: (
@@ -147,23 +147,23 @@ const FeatureCarousel: React.FC = () => {
     },
     {
       id: 4,
-      title: "No New Apps. Ever.",
-      description: "Your work happens where you already are: iMessage, Email and contacts. An email comes in, a task instantly appears.",
+      title: "Compliance, Built In.",
+      description: "SkySlope package assembly, deposit docs, FINTRAC checks. Archie asks, collects, and files. Humans verify when needed.",
       gradient: "from-orange-500 to-red-500",
       expandedContent: {
-        subtitle: "Seamless Native Integration",
-        details: "Work within the tools you already use daily. No new apps to learn, no new workflows to adopt. Archie lives where you do.",
+        subtitle: "SkySlope + FINTRAC",
+        details: "Archie compiles, uploads, and flags missing items. Human compliance reviews remain in the loop.",
         benefits: [
-          "Zero learning curve",
-          "Native iOS integration",
-          "Automatic task capture",
-          "Cross-platform sync"
+          "Auto‑compiled packages",
+          "Deposit slip & ID capture",
+          "Status dashboard",
+          "Audit‑ready files"
         ],
         useCases: [
-          "Email inquiries become tasks",
-          "Calendar events trigger reminders",
-          "Contact updates sync automatically",
-          "Messages create follow-ups"
+          "Send deposit docs to deals email",
+          "Upload signed lease to SkySlope",
+          "Review closing completeness",
+          "Request bank draft & IDs"
         ]
       },
       demo: (
@@ -192,23 +192,23 @@ const FeatureCarousel: React.FC = () => {
     },
     {
       id: 5,
-      title: "The Invisible CRM.",
-      description: "As you text with a client, the Notes field automatically builds a perfect timeline. You do nothing. It's just there.",
+      title: "Client Communication.",
+      description: "Congratulations emails, key‑exchange instructions, co‑op requests—sent on time, in your voice.",
       gradient: "from-indigo-600 to-purple-600",
       expandedContent: {
-        subtitle: "Automatic Relationship Management",
-        details: "Every interaction is captured, organized, and accessible. Build rich client profiles without lifting a finger.",
+        subtitle: "Automated emails & texts",
+        details: "Archie handles milestone communications and keeps everyone in the loop without you lifting a finger.",
         benefits: [
-          "Automatic note-taking",
-          "Conversation history",
-          "Preference tracking",
-          "Timeline visualization"
+          "On‑brand templates",
+          "Right message, right time",
+          "Co‑op and lawyer coordination",
+          "Clear confirmations"
         ],
         useCases: [
-          "Client preferences auto-documented",
-          "Deal history tracked automatically",
-          "Important dates remembered",
-          "Follow-up reminders created"
+          "Send final congratulations after closing",
+          "Email co‑op for buyer’s lawyer info",
+          "Send lawyer email package",
+          "Send key exchange instructions"
         ]
       },
       demo: (
@@ -236,23 +236,23 @@ const FeatureCarousel: React.FC = () => {
     },
     {
       id: 6,
-      title: "Your Team, In Sync.",
-      description: "A beautifully simple board shows every task. When done, it smoothly animates to 'Complete.' Everyone sees it.",
+      title: "Tracking Sheets, Updated.",
+      description: "EARE TV, sales tracking, lease tracking, sign & lockbox—kept current automatically.",
       gradient: "from-cyan-500 to-blue-600",
       expandedContent: {
-        subtitle: "Real-Time Team Coordination",
-        details: "Keep your entire team aligned with a shared view of all tasks, listings, and client interactions. Updates happen instantly.",
+        subtitle: "Brokerage data hygiene",
+        details: "Archie updates your spreadsheets and dashboards so you don’t have to.",
         benefits: [
-          "Live task updates",
-          "Team visibility",
-          "Progress tracking",
-          "Instant notifications"
+          "No more manual updates",
+          "TV boards always correct",
+          "Lease/sales tabs accurate",
+          "Reusable reporting"
         ],
         useCases: [
-          "Listing tasks distributed automatically",
-          "Team members see updates in real-time",
-          "Completion status synced instantly",
-          "Workload balanced across team"
+          "Update EARE TV",
+          "Switch conditional to firm",
+          "Log sign & lockbox inventory",
+          "Archive Slack threads after close"
         ]
       },
       demo: (
@@ -274,23 +274,23 @@ const FeatureCarousel: React.FC = () => {
     },
     {
       id: 7,
-      title: "It Speaks Human.",
-      description: "Archie sends: 'All set. Photos are booked for Tuesday at 10am.' Clean, simple, exactly what you'd say.",
+      title: "Calendar & Follow‑Ups.",
+      description: "Closing dates scheduled. One‑month post‑move‑in follow‑ups set. Reminders you won’t miss.",
       gradient: "from-pink-500 to-rose-600",
       expandedContent: {
-        subtitle: "Natural Communication Style",
-        details: "No robotic responses or corporate jargon. Archie communicates like a real team member, using natural, conversational language.",
+        subtitle: "Never miss a moment",
+        details: "Key dates land on your calendar, and Archie checks in when it matters.",
         benefits: [
-          "Human-like responses",
-          "Context-aware tone",
-          "Professional yet friendly",
-          "Clear and concise"
+          "Calendar integration",
+          "Proactive reminders",
+          "Simple confirmations",
+          "Agent‑friendly summaries"
         ],
         useCases: [
-          "Client communications feel personal",
-          "Team updates sound natural",
-          "Confirmations are clear and friendly",
-          "Complex info explained simply"
+          "Schedule closing date",
+          "Set 1‑month move‑in follow‑up",
+          "Confirm inspection reminders",
+          "Daily plan by text"
         ]
       },
       demo: (
@@ -318,23 +318,23 @@ const FeatureCarousel: React.FC = () => {
     },
     {
       id: 8,
-      title: "Proactive, Not Reactive.",
-      description: "An alert pops up: 'The Robinson inspection is tomorrow. Need me to confirm with the agent?' Thinking ahead for you.",
+      title: "No New Apps.",
+      description: "Everything runs through your texts, calls, voice memos, Contacts, and Calendar. It’s invisible.",
       gradient: "from-yellow-500 to-orange-600",
       expandedContent: {
-        subtitle: "Intelligent Anticipation",
-        details: "Archie doesn't wait for you to ask. It anticipates needs, suggests actions, and keeps you ahead of deadlines.",
+        subtitle: "Work where you already are",
+        details: "Archie meets you in your native tools. Say it. Text it. Done.",
         benefits: [
-          "Predictive reminders",
-          "Smart suggestions",
-          "Deadline management",
-          "Proactive follow-ups"
+          "Zero learning curve",
+          "Faster adoption",
+          "Less context switching",
+          "Happier teams"
         ],
         useCases: [
-          "Inspection reminders before deadline",
-          "Contract expiration alerts",
-          "Follow-up suggestions after showings",
-          "Market update notifications"
+          "Text to create a task",
+          "Reply to approve a draft",
+          "Send a voice memo to brief Archie",
+          "Contacts stay in sync automatically"
         ]
       },
       demo: (
@@ -408,12 +408,12 @@ const FeatureCarousel: React.FC = () => {
 
   return (
     <div className="relative w-full">
-      {/* Horizontal scroll container */}
-      <div className="feature-carousel-scroll overflow-x-auto overflow-y-hidden scroll-smooth">
-        <div className="flex gap-6 pb-4">
+      {/* Horizontal scroll container (full-bleed, no parent rounding) */}
+      <div className="feature-carousel-scroll overflow-x-auto overflow-y-visible scroll-smooth snap-x snap-mandatory">
+        <div className="flex gap-6 pb-6 px-6 md:px-10">
           {features.map((feature) => (
             <Dialog key={feature.id} open={openModal === feature.id} onOpenChange={(open) => !open && setOpenModal(null)}>
-              <div className={`relative flex-none w-[90vw] sm:w-[400px] md:w-[450px] h-[750px] bg-gradient-to-br ${feature.gradient} rounded-3xl overflow-hidden p-6 flex flex-col shadow-2xl snap-start`}>
+              <div className={`relative flex-none w-[88vw] sm:w-[420px] md:w-[480px] h-[750px] bg-gradient-to-br ${feature.gradient} rounded-3xl overflow-hidden p-6 flex flex-col shadow-2xl snap-start`}>
                 {/* Visual section - 70% */}
                 <div className="flex-1 relative">
                   {feature.demo}

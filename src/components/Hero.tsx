@@ -8,11 +8,11 @@ const Hero: React.FC = () => {
         {/* Headline */}
         <div className="text-center mb-16 animate-fade-in">
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight">
-            <span className="text-foreground">The End of</span>
+            <span className="text-foreground">An Invisible Operating System</span>
             <br />
             <span className="relative inline-block mt-2">
               <span className="relative z-10 text-foreground px-8 py-3">
-                Chaos.
+                for Real&nbsp;Estate.
               </span>
               <span className="absolute inset-0 bg-highlight rounded-full scale-110 -rotate-1" />
             </span>
@@ -27,7 +27,7 @@ const Hero: React.FC = () => {
         {/* Subheadline - moved below iPhone */}
         <div className="text-center mt-16 animate-fade-in animation-delay-300">
           <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto">
-            Run your business from your text messages.
+            No new apps. It works through your texts, calls, voice memos, Contacts, and Calendar.
           </p>
         </div>
       </div>
